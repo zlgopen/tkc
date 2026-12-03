@@ -1,5 +1,8 @@
 # 最新动态
 
+2026/12/03
+  * improve cache_clock(感谢兆坤提供补丁)
+
 2026/12/01
   * improve raw_hash_table_bucket_distribution_test(感谢兆坤提供补丁)
 
